@@ -1,8 +1,8 @@
-:HL["/_next/static/chunks/3lfyz2a1bevtg.css","style"]
+:HL["/_next/static/chunks/3_mir7jbistk3.css","style"]
 :HL["/_next/static/media/9a321a2c78eff0b5-s.p.1bkzbscqrt8rl.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/db545dba463279ae-s.p.1cp9-4nby68jc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"grazia-slovenia-fashion-film","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"lavori","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(sito)","h":262240,"c":"$Q2"}]]
-0:{"b":"IHHAyeQRvNTW68ENpetxa","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"8zB_TiwjSKHwJuj2rZabx","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
