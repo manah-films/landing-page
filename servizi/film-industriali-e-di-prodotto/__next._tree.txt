@@ -1,10 +1,11 @@
-:HL["/_next/static/chunks/2rqeus7mqfzd_.css","style"]
+:HL["/_next/static/chunks/1bmpzzg_6i4i-.css","style"]
 :HL["/_next/static/media/8c9dc27be88b6e9d-s.p.41entnodl3flq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/9d036f80216c14ee-s.p.3u4lli0-axodc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/c6a5c2fdc12da45c-s.p.17-aodiw50953.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/ff7a274f15cf4b95-s.p.3ban1072i5dvc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/f462257512209772-s.p.39pl-v7c3qrze.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/media/ettore-22-800.webp","image",{"imageSrcSet":"/media/ettore-22-800.webp 800w, /media/ettore-22.webp 1280w","imageSizes":"(min-width:821px) 94vw, 92vw","fetchPriority":"high"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"film-industriali-e-di-prodotto","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"servizi","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(sito)","h":262240,"c":"$Q2"}]]
-0:{"b":"h3jk0q0nXOMOc9aePyZAQ","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"M8i8Ztp5E4mrzChufz-qc","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
