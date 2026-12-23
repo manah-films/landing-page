@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/12xk7douul4d8.css","style"]
+:HL["/_next/static/chunks/1p_vkl7vq8c4_.css","style"]
 :HL["/_next/static/media/4bd950c905cec094-s.p.2cu9iw-l3ih8o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/8c9dc27be88b6e9d-s.p.41entnodl3flq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/9d036f80216c14ee-s.p.3u4lli0-axodc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -7,4 +7,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"contatti","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(sito)","h":96,"c":"$Q2"}]]
-0:{"b":"6YMHbMOmqxBf82iMe2EjP","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"dh4-qu7mt2xnnrJ0d5Ebq","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
