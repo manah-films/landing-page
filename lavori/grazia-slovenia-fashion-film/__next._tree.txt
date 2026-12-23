@@ -1,11 +1,11 @@
-:HL["/_next/static/chunks/3rc1a2hd8mf0m.css","style"]
+:HL["/_next/static/chunks/12xk7douul4d8.css","style"]
 :HL["/_next/static/media/4bd950c905cec094-s.p.2cu9iw-l3ih8o.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/8c9dc27be88b6e9d-s.p.41entnodl3flq.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/9d036f80216c14ee-s.p.3u4lli0-axodc.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/de9751bfdfafdac8-s.p.0tlhhw_qyyfys.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/c6a5c2fdc12da45c-s.p.17-aodiw50953.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/f462257512209772-s.p.39pl-v7c3qrze.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/fce692aaf0985484-s.p.33jraz4m6n5g3.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"slug","t":"d","k":"grazia-slovenia-fashion-film","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"lavori","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(sito)","h":262240,"c":"$Q2"}]]
-0:{"b":"wa7ifF1piIIbZXdGeryr-","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"6YMHbMOmqxBf82iMe2EjP","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
