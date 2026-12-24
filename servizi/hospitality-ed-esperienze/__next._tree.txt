@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/3tp924n3hupzz.css","style"]
+:HL["/_next/static/chunks/2o6hoja6npc85.css","style"]
 :HL["/_next/static/media/Satoshi_Variable-s.p.2ta4m073o532p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/Satoshi_VariableItalic-s.p.3w48syjfdtm3_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/media/ph-ad-lounge-800.webp","image",{"imageSrcSet":"/media/ph-ad-lounge-800.webp 800w, /media/ph-ad-lounge.webp 1600w","imageSizes":"(min-width:821px) 94vw, 92vw","fetchPriority":"high"}]
@@ -6,4 +6,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"hospitality-ed-esperienze","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"servizi","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(sito)","h":262240,"c":"$Q2"}]]
-0:{"b":"4v8oqI-D-ICuKNAescRh5","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"KNi8eaNLx6jRZux82ag-X","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
