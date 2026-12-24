@@ -1,7 +1,7 @@
-:HL["/_next/static/chunks/27n93x3e8en5i.css","style"]
+:HL["/_next/static/chunks/3c4e5wkjzo4nf.css","style"]
 :HL["/_next/static/media/Satoshi_Variable-s.p.2ta4m073o532p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/Satoshi_VariableItalic-s.p.3w48syjfdtm3_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":"contatti","h":96,"c":"$Q3"}]]
 1:[["children",{"s":"(sito)","h":96,"c":"$Q2"}]]
-0:{"b":"DDtB2TlcYyMMYnjeA-z8s","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"QCLVP3qL9fxLRoEf8uE1L","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
