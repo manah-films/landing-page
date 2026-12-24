@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/2o6hoja6npc85.css","style"]
+:HL["/_next/static/chunks/16qyj1va0jlii.css","style"]
 :HL["/_next/static/media/Satoshi_Variable-s.p.2ta4m073o532p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/Satoshi_VariableItalic-s.p.3w48syjfdtm3_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/media/ettore-22-800.webp","image",{"imageSrcSet":"/media/ettore-22-800.webp 800w, /media/ettore-22.webp 1280w","imageSizes":"(min-width:821px) 94vw, 92vw","fetchPriority":"high"}]
@@ -6,4 +6,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"film-industriali-e-di-prodotto","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"servizi","h":262240,"c":"$Q3"}]]
 1:[["children",{"s":"(sito)","h":262240,"c":"$Q2"}]]
-0:{"b":"EyN_No5MYzXK2-G7mx1el","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"McmsfjcRxUPY6JwOBbXpK","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
