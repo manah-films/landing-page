@@ -1,8 +1,9 @@
-:HL["/_next/static/chunks/3c4e5wkjzo4nf.css","style"]
+:HL["/_next/static/chunks/3oi-vg_ci1u1j.css","style"]
+:HL["/_next/static/chunks/3_b32v87lapqn.css","style"]
 :HL["/_next/static/media/Satoshi_Variable-s.p.2ta4m073o532p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/Satoshi_VariableItalic-s.p.3w48syjfdtm3_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/media/poster-sarto-metro-v.webp","image",{"fetchPriority":"high","media":"(max-aspect-ratio: 4/5)"}]
 :HL["/media/poster-sarto-metro.webp","image",{"fetchPriority":"high","media":"(min-aspect-ratio: 4.01/5)"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
-1:[["children",{"s":"(sito)","h":96,"c":"$Q2"}]]
-0:{"b":"uZa11hCdKInwC7HkGBRqM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+1:[["children",{"s":"(sito)","h":64,"c":"$Q2"}]]
+0:{"b":"sRqDl2e4nudLPXejbtD2E","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
