@@ -2,20 +2,20 @@
 3:"/_next/static/chunks/12zzghlqdi8c5.js"
 4:I[39756,["$3"],"default"]
 5:I[37457,["$3"],"default"]
-a:"/_next/static/chunks/2skscm2t6y4nw.js"
-b:I[92130,["$3","$a"],"MotionProvider"]
-c:I[11109,["$3","$a"],"Tracker"]
-d:I[34298,["$3","$a"],"ModalProvider"]
-e:I[51765,["$3","$a"],"Intro"]
-f:I[16106,["$3","$a"],"Header"]
-10:I[26256,["$3","$a"],"Menu"]
-11:I[83936,["$3","$a"],"InPageLinks"]
-12:I[22638,["$3","$a"],"RevealObserver"]
+a:"/_next/static/chunks/2x__wkfi3pvgc.js"
+b:I[30313,["$3","$a"],"MotionProvider"]
+c:I[52483,["$3","$a"],"Tracker"]
+d:I[84036,["$3","$a"],"ModalProvider"]
+e:I[84393,["$3","$a"],"Intro"]
+f:I[11395,["$3","$a"],"Header"]
+10:I[68575,["$3","$a"],"Menu"]
+11:I[83180,["$3","$a"],"InPageLinks"]
+12:I[31264,["$3","$a"],"RevealObserver"]
 13:"ParallaxObserver"
-14:I[61327,["$3","$a"],"$13"]
+14:I[63907,["$3","$a"],"$13"]
 15:I[22016,["$3","$a"],""]
-16:I[22534,["$3","$a"],"AmbientVideo"]
-17:I[80362,["$3","$a"],"AnnoCorrente"]
+16:I[24772,["$3","$a"],"AmbientVideo"]
+17:I[3440,["$3","$a"],"AnnoCorrente"]
 1e:"ViewportBoundary"
 1f:I[97367,["$3"],"$1e"]
 20:"MetadataBoundary"
@@ -27,14 +27,14 @@ f:I[16106,["$3","$a"],"Header"]
 8:X
 9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","$Lb",null,{"children":[["$","$Lc",null,{}],["$","$Ld",null,{"children":[["$","a",null,{"className":"skip","href":"#contenuto","children":"Salta al contenuto"}],["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{"email":"hello@manahfilms.com","social":{"linkedin":"https://www.linkedin.com/company/manah-films/","instagram":"https://www.instagram.com/manahfilms/"}}],["$","$L11",null,{}],["$","$L12",null,{}],["$","$L14",null,{}],["$","main",null,{"id":"contenuto","tabIndex":-1,"children":[["$","title",null,{"children":"Pagina non trovata | Manah Films"}],["$","section",null,{"id":"non-trovata","className":"black","data-theme":"dark","data-hbg":"#000000","aria-labelledby":"non-trovata-t","children":[["$","p",null,{"className":"tiny","children":"Errore 404"}],["$","h1",null,{"id":"non-trovata-t","className":"cond","children":"Pagina non trovata"}],["$","p",null,{"className":"lead","children":"L'indirizzo che avete aperto non esiste o è stato spostato. Potete tornare alla home o scegliere un servizio."}],["$","$L15",null,{"className":"next","href":"/","children":"Torna alla home"}],["$","h2",null,{"className":"h-mono","children":"I nostri servizi"}],["$","ul",null,{"className":"nf-list","role":"list","children":[["$","li","brand-film",{"children":["$","$L15",null,{"href":"/servizi/brand-film/","children":"Brand film"}]}],["$","li","film-industriali-e-di-prodotto",{"children":["$","$L15",null,{"href":"/servizi/film-industriali-e-di-prodotto/","children":"Film industriali e di prodotto"}]}],["$","li","employer-branding",{"children":["$","$L15",null,{"href":"/servizi/employer-branding/","children":"Employer branding"}]}],["$","li","hospitality-ed-esperienze",{"children":["$","$L15",null,{"href":"/servizi/hospitality-ed-esperienze/","children":"Hospitality ed esperienze"}]}]]}]]}]]}],["$","footer",null,{"data-theme":"dark","data-hbg":"#000000","children":[["$","$L16",null,{"name":"mani-revers"}],["$","div",null,{"className":"fin","children":[["$","div",null,{"className":"top","children":[["$","p",null,{"className":"fh","children":"Avete un progetto in mente?"}],["$","a",null,{"className":"mail","href":"mailto:hello@manahfilms.com","data-track":"email","children":"hello@manahfilms.com"}],["$","p",null,{"className":"tag","children":"Film di marca per aziende e brand. Base in Italia, progetti in Italia e all'estero."}]]}],["$","div",null,{"className":"cols","children":[["$","nav",null,{"aria-label":"Servizi","children":[["$","p",null,{"className":"fh","children":"Servizi"}],["$","ul",null,{"role":"list","children":[["$","li","brand-film",{"children":["$","$L15",null,{"href":"/servizi/brand-film/","data-track":"servizio-brand-film","children":"Brand film"}]}],["$","li","film-industriali-e-di-prodotto",{"children":["$","$L15",null,{"href":"/servizi/film-industriali-e-di-prodotto/","data-track":"servizio-film-industriali-e-di-prodotto","children":"Industriali e prodotto"}]}],["$","li","employer-branding",{"children":["$","$L15",null,{"href":"/servizi/employer-branding/","data-track":"servizio-employer-branding","children":"Employer branding"}]}],["$","li","hospitality-ed-esperienze",{"children":["$","$L15",null,{"href":"/servizi/hospitality-ed-esperienze/","data-track":"servizio-hospitality-ed-esperienze","children":"Hospitality"}]}]]}]]}],["$","nav",null,{"aria-label":"Studio","children":[["$","p",null,{"className":"fh","children":"Studio"}],["$","ul",null,{"role":"list","children":[["$","li","/lavori/",{"children":["$","$L15",null,{"href":"/lavori/","children":"Lavori"}]}],["$","li","/#chi",{"children":["$","$L15",null,{"href":"/#chi","children":"Chi siamo"}]}],["$","li","/#metodo",{"children":["$","$L15",null,{"href":"/#metodo","children":"Metodo"}]}],["$","li","/#stills",{"children":["$","$L15",null,{"href":"/#stills","children":"Stills"}]}],["$","li","/contatti/",{"children":["$","$L15",null,{"href":"/contatti/","data-track":"contatti-footer","children":"Contatti"}]}]]}]]}],["$","div",null,{"className":"soc","children":[["$","p",null,{"className":"fh","children":"Seguiteci"}],["$","ul",null,{"role":"list","children":[["$","li",null,{"children":["$","a",null,{"href":"https://www.linkedin.com/company/manah-films/","data-track":"linkedin","children":"LinkedIn"}]}],["$","li",null,{"children":["$","a",null,{"href":"https://www.instagram.com/manahfilms/","data-track":"instagram","children":"Instagram"}]}]]}]]}]]}],["$","i",null,{"className":"lg lg-wordmark wm","aria-hidden":"true"}],["$","div",null,{"className":"lgl","children":[["$","span",null,{"children":["© ",["$","$L17",null,{"build":2026}]," ","Manah Films"]}],null,null,["$","$L15",null,{"href":"/privacy/","children":"Privacy e cookie"}],"$L18","$L19"]}]]}]]}]]}]]}],["$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$8"}}]]
 1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#000000"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","meta","0",{"name":"robots","content":"noindex, nofollow"}],["$","link","1",{"rel":"icon","href":"/icon.svg?icon.08obsjm56b22i.svg","sizes":"any","type":"image/svg+xml"}],["$","link","2",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0eyz77vxwtn1m.png","sizes":"180x180","type":"image/png"}],["$","$L23","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@24","v":null,"s":"$8"}},"u":"$@25","b":"3WOD0cfcDlT6okGQ-zU9x"}
-26:I[6209,["$3","$a"],"MotionToggle"]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#000000"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","meta","0",{"name":"robots","content":"noindex, nofollow"}],["$","link","1",{"rel":"icon","href":"/icon.svg?icon.08obsjm56b22i.svg","sizes":"any","type":"image/svg+xml"}],["$","link","2",{"rel":"apple-touch-icon","href":"/apple-icon.png?apple-icon.0eyz77vxwtn1m.png","sizes":"180x180","type":"image/png"}],["$","$L23","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@24","v":null,"s":"$8"}},"u":"$@25","b":"CFpDTT4V5mOxU1bS8Je3q"}
+26:I[3731,["$3","$a"],"MotionToggle"]
 27:I[97367,["$3"],"OutletBoundary"]
 :HL["/_next/static/chunks/3_b32v87lapqn.css","style"]
 18:["$","$L15",null,{"href":"/note-legali/","children":"Note legali"}]
 19:["$","$L26",null,{"on":"Pausa video","off":"Riproduci video","className":"ftoggle"}]
 1a:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3_b32v87lapqn.css","precedence":"next"}]
-1b:["$","script","script-0",{"src":"/_next/static/chunks/2skscm2t6y4nw.js","async":true}]
+1b:["$","script","script-0",{"src":"/_next/static/chunks/2x__wkfi3pvgc.js","async":true}]
 1c:["$","$L27",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]
 25:true
 8:300
